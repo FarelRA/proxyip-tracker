@@ -37,7 +37,6 @@ IP,Colo,Region
 129.150.36.214,SIN,Asia_Pacific
 129.150.41.57,SIN,Asia_Pacific
 129.150.49.34,SIN,Asia_Pacific
-129.150.56.199,SIN,Asia_Pacific
 129.150.59.192,SIN,Asia_Pacific
 129.150.60.100,SIN,Asia_Pacific
 129.150.61.173,SIN,Asia_Pacific
@@ -47,6 +46,7 @@ IP,Colo,Region
 129.151.196.95,ARN,Europe
 129.151.204.65,ORD,North_America
 129.151.205.48,ARN,Europe
+129.151.29.62,LAX,North_America
 129.151.70.70,LHR,Europe
 129.152.15.103,FRA,Europe
 129.153.129.25,IAD,North_America
@@ -55,6 +55,7 @@ IP,Colo,Region
 129.153.208.246,LAX,North_America
 129.153.210.205,LAX,North_America
 129.153.214.71,LAX,North_America
+129.153.58.219,YYZ,North_America
 129.153.58.59,YYZ,North_America
 129.153.65.249,LAX,North_America
 129.153.66.200,LAX,North_America
@@ -81,6 +82,7 @@ IP,Colo,Region
 129.159.37.136,SJC,North_America
 129.159.41.150,SJC,North_America
 129.159.84.71,IAD,North_America
+129.203.134.33,NRT,Asia_Pacific
 129.203.138.84,NRT,Asia_Pacific
 129.203.141.227,SIN,Asia_Pacific
 129.203.158.233,NRT,Asia_Pacific
@@ -111,7 +113,7 @@ IP,Colo,Region
 129.225.119.104,BOM,Asia_Pacific
 129.225.141.134,KIX,Asia_Pacific
 129.225.145.18,KIX,Asia_Pacific
-129.225.147.116,NRT,Asia_Pacific
+129.225.147.116,KIX,Asia_Pacific
 129.225.150.212,KIX,Asia_Pacific
 129.225.152.78,KIX,Asia_Pacific
 129.225.153.240,KIX,Asia_Pacific
@@ -119,7 +121,7 @@ IP,Colo,Region
 129.225.155.232,KIX,Asia_Pacific
 129.225.158.79,KIX,Asia_Pacific
 129.225.159.167,KIX,Asia_Pacific
-129.225.162.137,LAX,North_America
+129.225.162.137,KIX,Asia_Pacific
 129.225.162.25,KIX,Asia_Pacific
 129.225.164.234,KIX,Asia_Pacific
 129.225.172.166,KIX,Asia_Pacific
@@ -130,6 +132,7 @@ IP,Colo,Region
 129.225.188.222,KIX,Asia_Pacific
 129.225.197.30,KIX,Asia_Pacific
 129.225.201.237,KIX,Asia_Pacific
+129.225.210.224,NRT,Asia_Pacific
 129.225.240.42,KIX,Asia_Pacific
 129.225.250.24,KIX,Asia_Pacific
 129.225.252.80,KIX,Asia_Pacific
@@ -159,11 +162,10 @@ IP,Colo,Region
 130.61.171.153,FRA,Europe
 130.61.185.130,FRA,Europe
 130.61.187.66,FRA,Europe
-130.61.228.195,FRA,Europe
 130.61.239.118,FRA,Europe
 130.61.240.253,FRA,Europe
 130.61.254.42,CDG,Europe
-130.61.254.55,WAW,Europe
+130.61.254.55,BCN,Europe
 130.61.38.70,FRA,Europe
 130.61.47.176,FRA,Europe
 130.61.48.18,FRA,Europe
@@ -197,6 +199,7 @@ IP,Colo,Region
 132.145.86.54,ICN,Asia_Pacific
 132.145.90.227,ICN,Asia_Pacific
 132.226.102.198,LAX,North_America
+132.226.103.138,LAX,North_America
 132.226.111.42,LAX,North_America
 132.226.113.185,LAX,North_America
 132.226.131.96,LHR,Europe
@@ -210,7 +213,6 @@ IP,Colo,Region
 132.226.199.170,FRA,Europe
 132.226.218.19,ZRH,Europe
 132.226.229.123,ICN,Asia_Pacific
-132.226.229.153,ICN,Asia_Pacific
 132.226.23.185,ICN,Asia_Pacific
 132.226.231.239,ICN,Asia_Pacific
 132.226.29.245,LAX,North_America
@@ -246,7 +248,6 @@ IP,Colo,Region
 137.131.2.207,LAX,North_America
 137.131.20.147,LAX,North_America
 137.131.23.94,LAX,North_America
-137.131.232.113,GRU,South_America
 137.131.4.205,LAX,North_America
 137.131.54.130,LAX,North_America
 137.131.9.209,LAX,North_America
@@ -277,8 +278,7 @@ IP,Colo,Region
 138.2.31.85,NRT,Asia_Pacific
 138.2.37.59,KIX,Asia_Pacific
 138.2.41.8,KIX,Asia_Pacific
-138.2.43.153,NRT,Asia_Pacific
-138.2.47.128,KIX,Asia_Pacific
+138.2.43.153,SJC,North_America
 138.2.47.177,KIX,Asia_Pacific
 138.2.5.136,NRT,Asia_Pacific
 138.2.52.152,KIX,Asia_Pacific
@@ -296,7 +296,7 @@ IP,Colo,Region
 138.3.212.137,NRT,Asia_Pacific
 138.3.252.204,FRA,Europe
 138.3.254.178,FRA,Europe
-139.185.59.24,DXB,Middle_East
+139.185.59.24,MRS,Europe
 140.238.12.45,NRT,Asia_Pacific
 140.238.121.236,LHR,Europe
 140.238.122.171,LHR,Europe
@@ -345,6 +345,7 @@ IP,Colo,Region
 140.245.44.94,SIN,Asia_Pacific
 140.245.57.206,SIN,Asia_Pacific
 140.245.59.219,SIN,Asia_Pacific
+140.245.65.122,ICN,Asia_Pacific
 140.245.65.225,ICN,Asia_Pacific
 140.245.67.187,ICN,Asia_Pacific
 140.245.70.145,ICN,Asia_Pacific
@@ -354,13 +355,12 @@ IP,Colo,Region
 140.245.97.213,SIN,Asia_Pacific
 140.245.97.215,SIN,Asia_Pacific
 140.245.98.95,SIN,Asia_Pacific
-140.83.48.48,NRT,Asia_Pacific
+140.83.48.48,SJC,North_America
 140.83.50.165,KIX,Asia_Pacific
 140.83.51.32,KIX,Asia_Pacific
 140.83.52.104,KIX,Asia_Pacific
-140.83.58.91,KIX,Asia_Pacific
+140.83.58.91,SJC,North_America
 140.83.61.171,KIX,Asia_Pacific
-140.83.86.166,KIX,Asia_Pacific
 140.83.87.149,KIX,Asia_Pacific
 141.144.197.66,AMS,Europe
 141.144.203.94,AMS,Europe
@@ -374,7 +374,6 @@ IP,Colo,Region
 141.147.152.9,KIX,Asia_Pacific
 141.147.157.204,KIX,Asia_Pacific
 141.147.159.12,KIX,Asia_Pacific
-141.147.160.9,NRT,Asia_Pacific
 141.147.162.33,NRT,Asia_Pacific
 141.147.169.152,NRT,Asia_Pacific
 141.147.171.19,NRT,Asia_Pacific
@@ -396,14 +395,13 @@ IP,Colo,Region
 141.148.187.93,LAX,North_America
 141.148.194.167,BOM,Asia_Pacific
 141.148.59.205,IAD,North_America
-141.253.118.230,MUC,Europe
+141.253.118.230,CDG,Europe
 141.253.194.63,MAD,Europe
 143.47.180.153,AMS,Europe
 143.47.245.233,LHR,Europe
 143.47.96.200,IAD,North_America
 144.22.41.181,SCL,South_America
 144.22.43.96,SCL,South_America
-144.24.10.8,LAX,North_America
 144.24.113.242,BOM,Asia_Pacific
 144.24.130.61,BOM,Asia_Pacific
 144.24.152.218,BOM,Asia_Pacific
@@ -413,7 +411,6 @@ IP,Colo,Region
 144.24.228.237,LHR,Europe
 144.24.246.106,ZRH,Europe
 144.24.252.66,ZRH,Europe
-144.24.253.181,ZRH,Europe
 144.24.255.71,ZRH,Europe
 144.24.27.139,LAX,North_America
 144.24.30.113,LAX,North_America
@@ -424,13 +421,11 @@ IP,Colo,Region
 144.24.60.10,LAX,North_America
 144.24.61.241,LAX,North_America
 144.24.71.135,ICN,Asia_Pacific
-144.24.72.198,ICN,Asia_Pacific
 144.24.8.5,LAX,North_America
 144.24.83.130,ICN,Asia_Pacific
 144.24.84.206,ICN,Asia_Pacific
 145.241.127.184,DXB,Middle_East
 145.241.185.19,JNB,Africa
-145.241.219.221,ORD,North_America
 145.241.236.79,LHR,Europe
 145.241.244.174,LHR,Europe
 146.235.16.201,SIN,Asia_Pacific
@@ -460,7 +455,7 @@ IP,Colo,Region
 146.56.158.34,ICN,Asia_Pacific
 146.56.159.35,ICN,Asia_Pacific
 146.56.171.239,ICN,Asia_Pacific
-146.56.172.209,ICN,Asia_Pacific
+146.56.176.187,ICN,Asia_Pacific
 146.56.182.173,ICN,Asia_Pacific
 146.56.190.133,ICN,Asia_Pacific
 146.56.38.232,ICN,Asia_Pacific
@@ -471,6 +466,7 @@ IP,Colo,Region
 147.224.10.228,SJC,North_America
 147.224.160.80,ORD,North_America
 147.224.179.61,CMH,North_America
+147.224.243.122,LAX,North_America
 147.224.244.161,LAX,North_America
 147.224.32.242,SJC,North_America
 147.224.32.92,SJC,North_America
@@ -488,7 +484,7 @@ IP,Colo,Region
 147.224.63.167,SJC,North_America
 147.224.9.4,SJC,North_America
 147.5.102.138,YYZ,North_America
-148.116.81.218,YYZ,North_America
+148.116.81.218,EWR,North_America
 149.118.130.71,SIN,Asia_Pacific
 149.118.140.159,SIN,Asia_Pacific
 149.118.145.15,SIN,Asia_Pacific
@@ -496,6 +492,7 @@ IP,Colo,Region
 149.118.152.109,SIN,Asia_Pacific
 149.118.154.221,SIN,Asia_Pacific
 149.118.37.26,SIN,Asia_Pacific
+149.118.39.63,SIN,Asia_Pacific
 149.118.39.70,SIN,Asia_Pacific
 149.118.43.59,SIN,Asia_Pacific
 149.118.48.187,SIN,Asia_Pacific
@@ -507,6 +504,7 @@ IP,Colo,Region
 150.136.117.165,IAD,North_America
 150.136.139.228,IAD,North_America
 150.136.14.119,IAD,North_America
+150.136.145.70,IAD,North_America
 150.136.160.138,IAD,North_America
 150.136.173.210,IAD,North_America
 150.136.226.19,IAD,North_America
@@ -515,7 +513,6 @@ IP,Colo,Region
 150.136.58.0,IAD,North_America
 150.136.62.130,IAD,North_America
 150.136.81.108,IAD,North_America
-150.136.87.192,IAD,North_America
 150.230.155.135,FRA,Europe
 150.230.155.145,FRA,Europe
 150.230.180.243,IAD,North_America
@@ -533,10 +530,9 @@ IP,Colo,Region
 150.230.41.59,SJC,North_America
 150.230.59.41,KIX,Asia_Pacific
 150.230.62.50,KIX,Asia_Pacific
-150.230.63.93,KIX,Asia_Pacific
 150.230.78.183,GRU,South_America
 151.145.33.145,YUL,North_America
-151.145.42.203,ORD,North_America
+151.145.42.203,YUL,North_America
 151.145.61.12,YUL,North_America
 151.145.62.31,YUL,North_America
 151.145.78.30,NRT,Asia_Pacific
@@ -561,11 +557,9 @@ IP,Colo,Region
 152.67.79.135,ZRH,Europe
 152.67.81.69,ZRH,Europe
 152.67.85.239,ZRH,Europe
-152.67.99.162,SYD,Oceania
 152.69.199.75,KIX,Asia_Pacific
 152.69.200.164,KIX,Asia_Pacific
 152.69.200.216,KIX,Asia_Pacific
-152.69.201.44,SJC,North_America
 152.69.212.116,SIN,Asia_Pacific
 152.69.215.16,SIN,Asia_Pacific
 152.69.221.196,SIN,Asia_Pacific
@@ -587,6 +581,7 @@ IP,Colo,Region
 152.70.232.72,ICN,Asia_Pacific
 152.70.233.193,ICN,Asia_Pacific
 152.70.242.230,ICN,Asia_Pacific
+152.70.244.205,ICN,Asia_Pacific
 152.70.250.254,ICN,Asia_Pacific
 152.70.253.44,ICN,Asia_Pacific
 152.70.253.84,ICN,Asia_Pacific
@@ -600,13 +595,13 @@ IP,Colo,Region
 155.248.172.207,NRT,Asia_Pacific
 155.248.181.189,NRT,Asia_Pacific
 155.248.190.108,NRT,Asia_Pacific
-155.248.192.122,SJC,North_America
 155.248.193.241,SJC,North_America
 155.248.196.40,SJC,North_America
 155.248.196.73,SJC,North_America
 155.248.199.214,SJC,North_America
 155.248.201.90,SJC,North_America
 155.248.214.189,SJC,North_America
+155.248.254.49,BOM,Asia_Pacific
 157.137.229.226,MIA,North_America
 157.151.238.134,IAD,North_America
 157.151.4.93,GRU,South_America
@@ -620,11 +615,11 @@ IP,Colo,Region
 158.101.218.12,AMS,Europe
 158.101.31.127,LAX,North_America
 158.101.4.149,LAX,North_America
-158.101.5.169,LAX,North_America
 158.101.5.192,LAX,North_America
 158.101.5.66,LAX,North_America
 158.101.68.250,NRT,Asia_Pacific
 158.101.7.107,LAX,North_America
+158.101.8.34,LAX,North_America
 158.101.84.125,NRT,Asia_Pacific
 158.101.91.152,NRT,Asia_Pacific
 158.101.97.163,IAD,North_America
@@ -635,6 +630,7 @@ IP,Colo,Region
 158.179.175.177,ICN,Asia_Pacific
 158.179.192.217,SJC,North_America
 158.179.206.143,ARN,Europe
+158.180.12.165,AMS,Europe
 158.180.231.216,FRA,Europe
 158.180.239.66,FRA,Europe
 158.180.4.187,SYD,Oceania
@@ -657,6 +653,7 @@ IP,Colo,Region
 161.118.153.136,ICN,Asia_Pacific
 161.118.164.123,BOM,Asia_Pacific
 161.118.171.161,BOM,Asia_Pacific
+161.118.193.210,SIN,Asia_Pacific
 161.118.194.248,SIN,Asia_Pacific
 161.118.196.137,SIN,Asia_Pacific
 161.118.197.115,SIN,Asia_Pacific
@@ -679,14 +676,15 @@ IP,Colo,Region
 161.118.219.55,SIN,Asia_Pacific
 161.118.220.61,SIN,Asia_Pacific
 161.118.226.12,SIN,Asia_Pacific
+161.118.229.207,SIN,Asia_Pacific
 161.118.229.80,SIN,Asia_Pacific
 161.118.232.138,SIN,Asia_Pacific
 161.118.239.121,SIN,Asia_Pacific
 161.118.239.161,SIN,Asia_Pacific
 161.118.239.25,SIN,Asia_Pacific
-161.118.242.8,SIN,Asia_Pacific
 161.118.250.135,SIN,Asia_Pacific
 161.118.251.87,SIN,Asia_Pacific
+161.118.252.233,SIN,Asia_Pacific
 161.118.253.228,SIN,Asia_Pacific
 161.118.255.139,SIN,Asia_Pacific
 161.153.116.71,LAX,North_America
@@ -709,12 +707,13 @@ IP,Colo,Region
 161.33.11.13,KIX,Asia_Pacific
 161.33.129.98,NRT,Asia_Pacific
 161.33.133.222,NRT,Asia_Pacific
+161.33.135.154,NRT,Asia_Pacific
 161.33.14.127,KIX,Asia_Pacific
-161.33.146.130,NRT,Asia_Pacific
 161.33.149.10,NRT,Asia_Pacific
 161.33.15.101,KIX,Asia_Pacific
 161.33.15.172,KIX,Asia_Pacific
 161.33.150.171,NRT,Asia_Pacific
+161.33.152.44,NRT,Asia_Pacific
 161.33.153.155,SIN,Asia_Pacific
 161.33.154.89,NRT,Asia_Pacific
 161.33.171.219,NRT,Asia_Pacific
@@ -727,10 +726,8 @@ IP,Colo,Region
 161.33.185.212,NRT,Asia_Pacific
 161.33.189.209,HKG,Asia_Pacific
 161.33.19.213,KIX,Asia_Pacific
-161.33.190.83,NRT,Asia_Pacific
 161.33.191.227,NRT,Asia_Pacific
 161.33.194.204,NRT,Asia_Pacific
-161.33.197.129,NRT,Asia_Pacific
 161.33.20.140,KIX,Asia_Pacific
 161.33.204.246,NRT,Asia_Pacific
 161.33.206.185,NRT,Asia_Pacific
@@ -744,6 +741,8 @@ IP,Colo,Region
 161.33.220.160,NRT,Asia_Pacific
 161.33.221.126,NRT,Asia_Pacific
 161.33.223.163,NRT,Asia_Pacific
+161.33.223.62,NRT,Asia_Pacific
+161.33.236.4,SYD,Oceania
 161.33.237.158,SYD,Oceania
 161.33.26.243,KIX,Asia_Pacific
 161.33.27.159,KIX,Asia_Pacific
@@ -757,7 +756,7 @@ IP,Colo,Region
 161.33.40.214,KIX,Asia_Pacific
 161.33.41.72,KIX,Asia_Pacific
 161.33.43.55,KIX,Asia_Pacific
-161.33.47.190,KIX,Asia_Pacific
+161.33.47.190,SEA,North_America
 161.33.47.66,KIX,Asia_Pacific
 161.33.5.192,KIX,Asia_Pacific
 161.33.5.55,KIX,Asia_Pacific
@@ -787,7 +786,6 @@ IP,Colo,Region
 163.192.27.167,SJC,North_America
 163.192.28.124,SJC,North_America
 163.192.28.90,SJC,North_America
-163.192.29.123,SJC,North_America
 163.192.29.190,SJC,North_America
 163.192.3.96,SJC,North_America
 163.192.33.7,SJC,North_America
@@ -806,6 +804,7 @@ IP,Colo,Region
 163.192.62.250,SJC,North_America
 163.192.63.168,SJC,North_America
 163.192.8.37,SJC,North_America
+164.152.252.110,GRU,South_America
 165.1.72.228,SJC,North_America
 165.1.78.42,SJC,North_America
 165.1.79.118,SJC,North_America
@@ -826,7 +825,6 @@ IP,Colo,Region
 168.107.26.74,ICN,Asia_Pacific
 168.107.32.198,ICN,Asia_Pacific
 168.107.36.135,ICN,Asia_Pacific
-168.107.36.254,ICN,Asia_Pacific
 168.107.38.168,ICN,Asia_Pacific
 168.107.45.207,ICN,Asia_Pacific
 168.107.5.184,ICN,Asia_Pacific
@@ -856,7 +854,6 @@ IP,Colo,Region
 168.110.0.212,NRT,Asia_Pacific
 168.110.103.174,ICN,Asia_Pacific
 168.110.104.193,ICN,Asia_Pacific
-168.110.106.25,SIN,Asia_Pacific
 168.110.109.125,ICN,Asia_Pacific
 168.110.120.177,SIN,Asia_Pacific
 168.110.122.123,ICN,Asia_Pacific
@@ -886,10 +883,10 @@ IP,Colo,Region
 168.110.6.157,NRT,Asia_Pacific
 168.110.62.19,NRT,Asia_Pacific
 168.110.7.91,NRT,Asia_Pacific
-168.110.98.93,ICN,Asia_Pacific
 168.110.99.250,ICN,Asia_Pacific
 168.138.101.56,SYD,Oceania
 168.138.110.138,SYD,Oceania
+168.138.15.48,MEL,Oceania
 168.138.165.174,SIN,Asia_Pacific
 168.138.169.93,SIN,Asia_Pacific
 168.138.176.180,SIN,Asia_Pacific
@@ -901,7 +898,6 @@ IP,Colo,Region
 168.138.190.169,SIN,Asia_Pacific
 168.138.193.135,NRT,Asia_Pacific
 168.138.193.193,NRT,Asia_Pacific
-168.138.203.159,NRT,Asia_Pacific
 168.138.22.243,MEL,Oceania
 168.138.221.12,NRT,Asia_Pacific
 168.138.29.110,MEL,Oceania
@@ -928,8 +924,10 @@ IP,Colo,Region
 170.9.4.100,SJC,North_America
 170.9.42.175,YUL,North_America
 170.9.43.85,YUL,North_America
+170.9.48.117,SJC,North_America
 170.9.52.70,SJC,North_America
 170.9.59.109,SJC,North_America
+170.9.59.110,SJC,North_America
 170.9.59.156,SJC,North_America
 170.9.63.50,SJC,North_America
 192.18.136.255,SJC,North_America
@@ -943,6 +941,8 @@ IP,Colo,Region
 192.9.143.83,SJC,North_America
 192.9.149.198,SJC,North_America
 192.9.157.76,SJC,North_America
+192.9.158.13,SJC,North_America
+192.9.159.241,SJC,North_America
 192.9.159.92,SJC,North_America
 192.9.163.129,SYD,Oceania
 192.9.181.215,SYD,Oceania
@@ -996,12 +996,12 @@ IP,Colo,Region
 213.35.98.232,SIN,Asia_Pacific
 217.142.189.59,SIN,Asia_Pacific
 217.142.226.241,KIX,Asia_Pacific
-217.142.230.183,SEA,North_America
+217.142.230.183,NRT,Asia_Pacific
 217.142.230.33,KIX,Asia_Pacific
 217.142.232.118,KIX,Asia_Pacific
 217.142.232.60,KIX,Asia_Pacific
 217.142.233.175,KIX,Asia_Pacific
-217.142.233.41,NRT,Asia_Pacific
+217.142.233.41,KIX,Asia_Pacific
 217.142.236.152,KIX,Asia_Pacific
 217.142.244.178,KIX,Asia_Pacific
 217.142.251.106,KIX,Asia_Pacific
@@ -1025,11 +1025,9 @@ IP,Colo,Region
 51.170.178.234,AMS,Europe
 51.170.188.77,AMS,Europe
 64.110.100.232,KIX,Asia_Pacific
-64.110.101.125,KIX,Asia_Pacific
 64.110.102.208,KIX,Asia_Pacific
 64.110.104.119,KIX,Asia_Pacific
 64.110.104.30,KIX,Asia_Pacific
-64.110.104.95,KIX,Asia_Pacific
 64.110.70.64,ICN,Asia_Pacific
 64.110.75.33,ICN,Asia_Pacific
 64.110.82.71,ICN,Asia_Pacific
@@ -1068,8 +1066,7 @@ IP,Colo,Region
 80.225.202.221,BOM,Asia_Pacific
 80.225.233.118,BOM,Asia_Pacific
 80.225.64.251,JED,Middle_East
-80.225.87.229,FRA,Europe
-82.70.234.100,MRS,Europe
+82.70.234.100,CDG,Europe
 82.70.249.215,MRS,Europe
 82.70.251.114,MRS,Europe
 82.70.41.158,ARN,Europe
@@ -1085,12 +1082,13 @@ IP,Colo,Region
 84.12.23.208,FRA,Europe
 84.12.42.79,FRA,Europe
 84.12.54.143,FRA,Europe
+84.12.54.155,FRA,Europe
 84.235.167.198,AMS,Europe
 84.235.167.35,AMS,Europe
 84.235.169.125,AMS,Europe
 84.235.226.105,MRS,Europe
 84.235.232.207,MRS,Europe
-84.235.235.246,MRS,Europe
+84.235.235.246,CDG,Europe
 84.235.241.124,DXB,Middle_East
 84.235.255.82,DXB,Middle_East
 84.8.145.58,LHR,Europe
@@ -1102,7 +1100,6 @@ IP,Colo,Region
 89.168.100.165,FRA,Europe
 89.168.108.209,FRA,Europe
 89.168.127.24,FRA,Europe
-89.168.52.13,CDG,Europe
 89.168.64.112,FRA,Europe
 89.168.67.158,FRA,Europe
 92.4.84.235,BOM,Asia_Pacific
